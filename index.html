@@ -311,7 +311,6 @@
 
   btnAnim.addEventListener('click', () => {
     if (running) return;
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { render(1); return; }
     running = true; btnAnim.disabled = true;
     const t0 = performance.now(), D = 2400;
     const frame = now => {
